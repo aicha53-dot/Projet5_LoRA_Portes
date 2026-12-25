@@ -1,0 +1,15 @@
+{
+    "rank": 8,
+    "checkpoint": 300,
+    "lora_scale": 0.75,
+    "prompt_id": 3,
+    "prompt": "Photorealistic antique dark brown Moroccan wooden door with brass studs and two metal ring knockers, weathered medina wall, detailed wood texture, front view",
+    "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+    "seed": 456,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "image_filename": "r8_step300_scale0p75_prompt003.png",
+    "duration_seconds": 5.453,
+    "peak_pytorch_vram_gib": 3.184,
+    "lora_weights": "/content/drive/MyDrive/Projet5_LoRA_Portes/models/lora_rank8_steps300/checkpoint-300/pytorch_lora_weights.safetensors"
+}

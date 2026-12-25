@@ -1,0 +1,14 @@
+{
+    "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "id": 5,
+    "prompt": "Photorealistic close-up of an ancient Moroccan wooden door, intricate hand-carved geometric ornaments, aged brown wood, traditional brass hardware, highly detailed craftsmanship",
+    "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+    "seed": 2026,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "width": 512,
+    "height": 512,
+    "lora": false,
+    "duration_seconds": 4.9,
+    "peak_vram_gib": 5.76
+}

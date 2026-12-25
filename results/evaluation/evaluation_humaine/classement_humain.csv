@@ -1,0 +1,12 @@
+﻿modele,rank,checkpoint,lora_scale,nb_images,score_humain_moyen,fidelite,realisme,style_marocain,absence_artefacts
+lora_rank8,8,300,0.5,5,3.9,3.2,4.0,4.4,4.0
+lora_rank8,8,200,0.5,5,3.85,3.2,4.0,4.2,4.0
+lora_rank8,8,100,1.0,5,3.8,3.2,4.0,4.2,3.8
+lora_rank8,8,100,0.5,5,3.75,3.2,3.8,4.2,3.8
+lora_rank8,8,300,0.75,5,3.75,3.6,3.6,4.4,3.4
+lora_rank8,8,100,0.75,5,3.7,3.2,3.8,4.0,3.8
+lora_rank16,16,300,1.0,5,3.7,3.2,3.8,4.0,3.8
+baseline,0,0,0.0,5,3.65,2.8,3.8,4.2,3.8
+lora_rank8,8,200,0.75,5,3.65,3.2,3.8,4.2,3.4
+lora_rank8,8,300,1.0,5,3.55,3.4,3.4,4.2,3.2
+lora_rank8,8,200,1.0,5,3.3,2.8,3.4,3.8,3.2

@@ -1,0 +1,58 @@
+[
+    {
+        "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+        "id": 2,
+        "prompt": "Photorealistic traditional Moroccan wooden double door with colorful hand-painted floral patterns, elegant Moorish arch, ancient riad entrance, front view, natural daylight",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 123,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "width": 512,
+        "height": 512,
+        "lora": false,
+        "duration_seconds": 4.87,
+        "peak_vram_gib": 5.76
+    },
+    {
+        "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+        "id": 3,
+        "prompt": "Photorealistic antique dark brown Moroccan wooden door with brass studs and two metal ring knockers, weathered medina wall, detailed wood texture, front view",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 456,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "width": 512,
+        "height": 512,
+        "lora": false,
+        "duration_seconds": 4.81,
+        "peak_vram_gib": 5.76
+    },
+    {
+        "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+        "id": 4,
+        "prompt": "Photorealistic traditional Moroccan carved cedar wood door inside a pointed arch, colorful blue and green zellige tiles, intricate Islamic geometric patterns, historic Moroccan architecture",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 789,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "width": 512,
+        "height": 512,
+        "lora": false,
+        "duration_seconds": 4.88,
+        "peak_vram_gib": 5.76
+    },
+    {
+        "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+        "id": 5,
+        "prompt": "Photorealistic close-up of an ancient Moroccan wooden door, intricate hand-carved geometric ornaments, aged brown wood, traditional brass hardware, highly detailed craftsmanship",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 2026,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "width": 512,
+        "height": 512,
+        "lora": false,
+        "duration_seconds": 4.9,
+        "peak_vram_gib": 5.76
+    }
+]

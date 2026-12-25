@@ -1,0 +1,15 @@
+{
+    "rank": 8,
+    "checkpoint": 300,
+    "lora_scale": 0.75,
+    "prompt_id": 4,
+    "prompt": "Photorealistic traditional Moroccan carved cedar wood door inside a pointed arch, colorful blue and green zellige tiles, intricate Islamic geometric patterns, historic Moroccan architecture",
+    "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+    "seed": 789,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "image_filename": "r8_step300_scale0p75_prompt004.png",
+    "duration_seconds": 5.437,
+    "peak_pytorch_vram_gib": 3.184,
+    "lora_weights": "/content/drive/MyDrive/Projet5_LoRA_Portes/models/lora_rank8_steps300/checkpoint-300/pytorch_lora_weights.safetensors"
+}

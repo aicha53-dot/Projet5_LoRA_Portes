@@ -1,0 +1,57 @@
+{
+    "date_utc": "2026-11-24T11:43:48.445880+00:00",
+    "application": "Moroccan Doors AI",
+    "gradio_version": "6.31.0",
+    "gpu_disponible": false,
+    "comparaisons_testees": 5,
+    "comparaisons_reussies": 5,
+    "moteur_generation_prepare": true,
+    "generation_gpu_reellement_testee": false,
+    "tests": [
+        {
+            "exemple": 1,
+            "taille_512_ok": true,
+            "prompt_ok": true,
+            "seed_ok": true,
+            "images_differentes": true,
+            "difference_pixels_moyenne": 40.506,
+            "reussi": true
+        },
+        {
+            "exemple": 2,
+            "taille_512_ok": true,
+            "prompt_ok": true,
+            "seed_ok": true,
+            "images_differentes": true,
+            "difference_pixels_moyenne": 31.629,
+            "reussi": true
+        },
+        {
+            "exemple": 3,
+            "taille_512_ok": true,
+            "prompt_ok": true,
+            "seed_ok": true,
+            "images_differentes": true,
+            "difference_pixels_moyenne": 12.72,
+            "reussi": true
+        },
+        {
+            "exemple": 4,
+            "taille_512_ok": true,
+            "prompt_ok": true,
+            "seed_ok": true,
+            "images_differentes": true,
+            "difference_pixels_moyenne": 50.083,
+            "reussi": true
+        },
+        {
+            "exemple": 5,
+            "taille_512_ok": true,
+            "prompt_ok": true,
+            "seed_ok": true,
+            "images_differentes": true,
+            "difference_pixels_moyenne": 40.579,
+            "reussi": true
+        }
+    ]
+}

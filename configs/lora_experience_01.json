@@ -1,0 +1,32 @@
+{
+    "experiment_name": "lora_rank8_steps300",
+    "pretrained_model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "train_data_dir": "/content/drive/MyDrive/Projet5_LoRA_Portes/data/dataset_prepared_draft/train",
+    "output_dir": "/content/drive/MyDrive/Projet5_LoRA_Portes/models/lora_rank8_steps300",
+    "logging_dir": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/lora/logs",
+    "resolution": 512,
+    "train_batch_size": 1,
+    "gradient_accumulation_steps": 1,
+    "rank": 8,
+    "learning_rate": 0.0001,
+    "max_train_steps": 300,
+    "lr_scheduler": "constant",
+    "lr_warmup_steps": 0,
+    "mixed_precision": "fp16",
+    "gradient_checkpointing": true,
+    "use_8bit_adam": true,
+    "random_flip": false,
+    "checkpointing_steps": 100,
+    "checkpoints_total_limit": 2,
+    "seed": 42,
+    "smoke_test_steps": 10,
+    "vram_budget_gib": 11.0,
+    "dataset_status": "exploratory_reviewed",
+    "versions": {
+        "torch": "2.14.1+cu130",
+        "diffusers": "0.42.1",
+        "transformers": "5.22.1",
+        "accelerate": "1.15.0",
+        "peft": "0.21.2"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "rank": 16,
+    "steps_train": 300,
+    "lora_scale": 1.0,
+    "prompt_id": 5,
+    "seed": 2026,
+    "image_filename": "r16_step300_scale1p0_prompt005.png"
+}

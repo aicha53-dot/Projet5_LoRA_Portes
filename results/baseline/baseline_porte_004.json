@@ -1,0 +1,14 @@
+{
+    "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "id": 4,
+    "prompt": "Photorealistic traditional Moroccan carved cedar wood door inside a pointed arch, colorful blue and green zellige tiles, intricate Islamic geometric patterns, historic Moroccan architecture",
+    "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+    "seed": 789,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "width": 512,
+    "height": 512,
+    "lora": false,
+    "duration_seconds": 4.88,
+    "peak_vram_gib": 5.76
+}

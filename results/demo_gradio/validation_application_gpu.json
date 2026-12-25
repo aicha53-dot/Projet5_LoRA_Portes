@@ -1,0 +1,12 @@
+{
+  "date_utc": "2026-11-24T18:29:59.965467+00:00",
+  "gpu": "Tesla T4",
+  "galeries_valides": 5,
+  "generation_reelle_testee": true,
+  "generation_sauvegardee": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/demo_gradio/20261124_182933_d1a8b03d",
+  "modele": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rang": 8,
+  "steps_entrainement": 300,
+  "scale_test": 0.5,
+  "application_gradio_lancee": true
+}

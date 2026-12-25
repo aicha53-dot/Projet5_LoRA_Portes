@@ -1,0 +1,15 @@
+{
+    "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "lora_path": "/content/drive/MyDrive/Projet5_LoRA_Portes/models/lora_rank8_steps300/pytorch_lora_weights.safetensors",
+    "lora_steps": 300,
+    "lora_rank": 8,
+    "lora_scale": 1.0,
+    "prompt": "A photorealistic traditional Moroccan carved cedar wood double door, intricate geometric patterns, brass door knockers, ancient medina architecture, warm natural lighting, detailed craftsmanship, front view",
+    "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+    "seed": 42,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "duration_without_lora_s": 6.37,
+    "duration_with_lora_s": 5.44,
+    "diffusers_version": "0.42.1"
+}

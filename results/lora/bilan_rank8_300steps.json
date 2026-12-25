@@ -1,0 +1,14 @@
+{
+    "experiment_name": "lora_rank8_steps300",
+    "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "rank": 8,
+    "max_train_steps": 300,
+    "train_images": 15,
+    "learning_rate": 0.0001,
+    "duration_seconds": 218.05,
+    "peak_vram_observed_gib": 4.376,
+    "vram_limit_gib": 11.5,
+    "return_code": 0,
+    "success": true,
+    "output_dir": "/content/drive/MyDrive/Projet5_LoRA_Portes/models/lora_rank8_steps300"
+}

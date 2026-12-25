@@ -1,0 +1,14 @@
+{
+    "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "id": 2,
+    "prompt": "Photorealistic traditional Moroccan wooden double door with colorful hand-painted floral patterns, elegant Moorish arch, ancient riad entrance, front view, natural daylight",
+    "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+    "seed": 123,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "width": 512,
+    "height": 512,
+    "lora": false,
+    "duration_seconds": 4.87,
+    "peak_vram_gib": 5.76
+}

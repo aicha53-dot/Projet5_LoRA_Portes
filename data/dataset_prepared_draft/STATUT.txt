@@ -1,0 +1,2 @@
+Dataset techniquement préparé.
+Licences, captions et qualité finale à confirmer avant entraînement.

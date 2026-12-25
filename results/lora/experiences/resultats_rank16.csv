@@ -1,0 +1,6 @@
+﻿rank,steps_train,lora_scale,prompt_id,seed,image_filename
+16,300,1.0,1,42,r16_step300_scale1p0_prompt001.png
+16,300,1.0,2,123,r16_step300_scale1p0_prompt002.png
+16,300,1.0,3,456,r16_step300_scale1p0_prompt003.png
+16,300,1.0,4,789,r16_step300_scale1p0_prompt004.png
+16,300,1.0,5,2026,r16_step300_scale1p0_prompt005.png

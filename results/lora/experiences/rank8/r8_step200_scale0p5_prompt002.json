@@ -1,0 +1,15 @@
+{
+    "rank": 8,
+    "checkpoint": 200,
+    "lora_scale": 0.5,
+    "prompt_id": 2,
+    "prompt": "Photorealistic traditional Moroccan wooden double door with colorful hand-painted floral patterns, elegant Moorish arch, ancient riad entrance, front view, natural daylight",
+    "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+    "seed": 123,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "image_filename": "r8_step200_scale0p5_prompt002.png",
+    "duration_seconds": 5.274,
+    "peak_pytorch_vram_gib": 3.184,
+    "lora_weights": "/content/drive/MyDrive/Projet5_LoRA_Portes/models/lora_rank8_steps300/checkpoint-200/pytorch_lora_weights.safetensors"
+}

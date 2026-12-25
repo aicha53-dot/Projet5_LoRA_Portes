@@ -1,0 +1,21 @@
+{
+    "base_model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "lora_weights": "/content/drive/MyDrive/Projet5_LoRA_Portes/models/lora_rank8_steps300/pytorch_lora_weights.safetensors",
+    "rank": 8,
+    "training_steps": 300,
+    "lora_scale": 0.5,
+    "image_size": 512,
+    "inference_steps": 30,
+    "guidance_scale": 7.5,
+    "selection_method": "Highest mean assisted visual rating on five prompts",
+    "visual_score_mean": 3.9,
+    "baseline_visual_score": 3.65,
+    "clipscore": 0.8583576560020447,
+    "baseline_clipscore": 0.8687776565551758,
+    "dhash_mean_distance": 30.2,
+    "train_mean_similarity": 0.78658557,
+    "evaluation_images": 55,
+    "evaluation_prompts_per_configuration": 5,
+    "evaluation_limitation": "Assisted visual scoring, small evaluation set",
+    "created_at_utc": "2026-11-24T11:20:57.468367+00:00"
+}

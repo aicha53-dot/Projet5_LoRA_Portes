@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "prompt": "A photorealistic traditional Moroccan carved cedar wood double door, intricate geometric patterns, brass door knockers, ancient medina architecture, warm natural lighting, detailed craftsmanship, front view",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 42,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "baseline": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/baseline/baseline_porte_001.png",
+        "lora": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/lora/experiences/rank8/r8_step300_scale0p5_prompt001.png"
+    },
+    {
+        "id": 2,
+        "prompt": "Photorealistic traditional Moroccan wooden double door with colorful hand-painted floral patterns, elegant Moorish arch, ancient riad entrance, front view, natural daylight",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 123,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "baseline": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/baseline/baseline_porte_002.png",
+        "lora": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/lora/experiences/rank8/r8_step300_scale0p5_prompt002.png"
+    },
+    {
+        "id": 3,
+        "prompt": "Photorealistic antique dark brown Moroccan wooden door with brass studs and two metal ring knockers, weathered medina wall, detailed wood texture, front view",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 456,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "baseline": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/baseline/baseline_porte_003.png",
+        "lora": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/lora/experiences/rank8/r8_step300_scale0p5_prompt003.png"
+    },
+    {
+        "id": 4,
+        "prompt": "Photorealistic traditional Moroccan carved cedar wood door inside a pointed arch, colorful blue and green zellige tiles, intricate Islamic geometric patterns, historic Moroccan architecture",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 789,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "baseline": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/baseline/baseline_porte_004.png",
+        "lora": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/lora/experiences/rank8/r8_step300_scale0p5_prompt004.png"
+    },
+    {
+        "id": 5,
+        "prompt": "Photorealistic close-up of an ancient Moroccan wooden door, intricate hand-carved geometric ornaments, aged brown wood, traditional brass hardware, highly detailed craftsmanship",
+        "negative_prompt": "blurry, low quality, distorted, deformed, cartoon, illustration, watermark, text",
+        "seed": 2026,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "baseline": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/baseline/baseline_porte_005.png",
+        "lora": "/content/drive/MyDrive/Projet5_LoRA_Portes/results/lora/experiences/rank8/r8_step300_scale0p5_prompt005.png"
+    }
+]
